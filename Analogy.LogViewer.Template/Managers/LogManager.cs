@@ -7,7 +7,9 @@ namespace Analogy.LogViewer.Template.Managers
 {
     public class LogManager : ILogger
     {
+#pragma warning disable SA1309 // Field names should not begin with underscore
         private static readonly Lazy<LogManager> _instance = new Lazy<LogManager>();
+#pragma warning restore SA1309 // Field names should not begin with underscore
         public static LogManager Instance => _instance.Value;
         private ILogger? Logger { get; set; }
         public LogManager()

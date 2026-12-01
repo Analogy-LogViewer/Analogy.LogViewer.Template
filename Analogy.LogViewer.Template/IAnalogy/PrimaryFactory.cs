@@ -12,10 +12,10 @@ namespace Analogy.LogViewer.Template
     public abstract class PrimaryFactory : IAnalogyFactory
     {
         public abstract Guid FactoryId { get; set; }
-        public virtual string Title { get; set; } = "Data Provider";//override this
+        public virtual string Title { get; set; } = "Data Provider"; //override this
         public virtual IEnumerable<IAnalogyChangeLog> ChangeLog { get; set; } = ChangeLogList.GetChangeLog();
         public virtual IEnumerable<string> Contributors { get; set; } = new List<string> { "Lior Banai" };
-        public virtual string About { get; set; } = "Log Parser for Analogy Log Viewer";//override this
+        public virtual string About { get; set; } = "Log Parser for Analogy Log Viewer"; //override this
         public virtual IEnumerable<string>? AdditionalProbingLocation { get; set; } = Enumerable.Empty<string>();
         public virtual void RegisterNotificationCallback(INotificationReporter notificationReporter)
         => NotificationManager.Instance.SetReporter(notificationReporter);

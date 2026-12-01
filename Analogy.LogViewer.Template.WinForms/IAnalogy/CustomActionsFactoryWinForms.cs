@@ -8,9 +8,10 @@ namespace Analogy.LogViewer.Template.WinForms
 {
     public abstract class CustomActionsFactoryWinForms : CustomActionsFactory, IAnalogyCustomActionsFactoryWinForms
     {
+#pragma warning disable MA0016 // Prefer using collection abstraction instead of implementation
         public Dictionary<Guid, Image?> SmallImages { get; } = [];
         public Dictionary<Guid, Image?> LargeImages { get; } = [];
-
+#pragma warning restore MA0016 // Prefer using collection abstraction instead of implementation
         public virtual Image? LargeImage { get; set; } = Resources.ServerMode_32x32;
         public virtual Image? SmallImage { get; set; } = Resources.ServerMode_16x16;
         public virtual Image? GetCustomActionSmallImage(Guid componentId)

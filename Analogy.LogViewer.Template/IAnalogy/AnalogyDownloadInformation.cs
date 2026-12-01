@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 namespace Analogy.LogViewer.Template
 {
     /// <summary>
-    ///Object of this class gives you all the details about the update useful in handling the update logic yourself.
+    /// Object of this class gives you all the details about the update useful in handling the update logic yourself.
     /// </summary>
     [Serializable]
     public abstract class AnalogyDownloadInformation : IAnalogyDownloadInformation
@@ -79,8 +79,8 @@ namespace Analogy.LogViewer.Template
                     if (string.IsNullOrEmpty(InstalledVersionNumber))
                     {
                         Assembly assembly = Assembly.GetExecutingAssembly();
-                        FileVersionInfo fvi = FileVersionInfo.GetVersionInfo(assembly.Location);
-                        return new Version(fvi.FileVersion);
+                        FileVersionInfo fvi = FileVersionInfo.GetVersionInfo(System.AppContext.BaseDirectory);
+                        return new Version(fvi.FileVersion!);
                     }
                     return new Version(InstalledVersionNumber);
                 }
@@ -88,8 +88,8 @@ namespace Analogy.LogViewer.Template
                 {
                     LogManager.Instance.LogError(e, $"Error getting Version: {e.Message}", e, nameof(InstalledVersion));
                     Assembly assembly = Assembly.GetExecutingAssembly();
-                    FileVersionInfo fvi = FileVersionInfo.GetVersionInfo(assembly.Location);
-                    return new Version(fvi.FileVersion);
+                    FileVersionInfo fvi = FileVersionInfo.GetVersionInfo(System.AppContext.BaseDirectory);
+                    return new Version(fvi.FileVersion!);
                 }
             }
         }
@@ -100,17 +100,17 @@ namespace Analogy.LogViewer.Template
         public virtual bool Mandatory { get; set; }
 
         /// <summary>
-        ///Command line arguments used by Installer.
+        /// Command line arguments used by Installer.
         /// </summary>
         public virtual string? InstallerArgs { get; set; }
 
         /// <summary>
-        ///Checksum of the update file.
+        /// Checksum of the update file.
         /// </summary>
         public virtual string? Checksum { get; set; }
 
         /// <summary>
-        ///Hash algorithm that generated the checksum.
+        /// Hash algorithm that generated the checksum.
         /// </summary>
         public virtual string? HashingAlgorithm { get; set; }
 
