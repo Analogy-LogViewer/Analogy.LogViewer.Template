@@ -38,8 +38,7 @@ namespace Analogy.LogViewer.Template
         public virtual IEnumerable<AnalogyLogMessagePropertyName> HideExistingColumns() => Enumerable.Empty<AnalogyLogMessagePropertyName>();
         public virtual IEnumerable<string> HideAdditionalColumns() => Enumerable.Empty<string>();
 
-        public abstract Task<IEnumerable<IAnalogyLogMessage>> FetchMessages(int pageNumber, int pageCount, FilterCriteria filterCriteria,
-            CancellationToken token, ILogMessageCreatedHandler messagesHandler);
+        public abstract Task<IEnumerable<IAnalogyLogMessage>> FetchMessages(int pageNumber, int pageCount, FilterCriteria filterCriteria, ILogMessageCreatedHandler messagesHandler, CancellationToken token);
 
         public virtual Task ShutdownAsync(ILogger logger)
         {

@@ -1,4 +1,5 @@
 ﻿using Analogy.Interfaces;
+using Analogy.Interfaces.WinForms;
 using Analogy.LogViewer.Template.WinForms.Properties;
 using System;
 using System.Drawing;

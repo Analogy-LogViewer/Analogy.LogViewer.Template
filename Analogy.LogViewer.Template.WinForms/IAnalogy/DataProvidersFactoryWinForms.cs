@@ -14,8 +14,7 @@ namespace Analogy.LogViewer.Template.WinForms
             SmallImages.TryGetValue(componentId, out var img);
             return img;
         }
-
-        public Image? GetDataFacoryLargeImage(Guid componentId)
+        public Image? GetDataFactoryLargeImage(Guid componentId)
         {
             LargeImages.TryGetValue(componentId, out var img);
             return img;

@@ -36,8 +36,7 @@ namespace Analogy.LogViewer.Template
 
         public virtual IEnumerable<string> HideAdditionalColumns() => Enumerable.Empty<string>();
 
-        public abstract Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, CancellationToken token,
-            ILogMessageCreatedHandler messagesHandler);
+        public abstract Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, ILogMessageCreatedHandler messagesHandler, CancellationToken token);
 
         public IEnumerable<FileInfo> GetSupportedFiles(DirectoryInfo dirInfo, bool recursiveLoad) =>
             GetSupportedFilesInternal(dirInfo, recursiveLoad);
