@@ -7,7 +7,7 @@
     <PackageVersion Include="Analogy.CommonUtilities" Version="10.0.2" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces" Version="10.0.2" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces.WinForms" Version="10.0.2" />
-    <PackageVersion Include="Analogy.LogViewer.Template" Version="10.0.0.1" />
+    <PackageVersion Include="Analogy.LogViewer.Template" Version="10.0.2" />
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.357" />
     <PackageVersion Include="Meziantou.Polyfill" Version="1.0.174" />
     <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0" />
